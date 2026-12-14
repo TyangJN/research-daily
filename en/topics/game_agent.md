@@ -16,8 +16,11 @@
 - `(abs:NPC OR abs:NPCs OR abs:"non-player character" OR abs:"non-player characters" OR abs:"game characters" OR abs:"interactive fiction" OR abs:"interactive narrative" OR abs:"interactive storytelling") AND L`
 - `(abs:"game design" OR abs:"game generation" OR abs:"game development" OR abs:"level design" OR abs:"level generation" OR abs:"playable games" OR abs:"game engine" OR abs:playtesting) AND L`
 - `(abs:"video games" OR abs:"video game" OR abs:"game agents" OR abs:"game agent" OR abs:"game-playing" OR abs:Minecraft OR abs:Pokemon OR abs:"text-based games" OR abs:"open-world games") AND L`
+- `(abs:gameplay OR abs:"player experience" OR abs:"role-playing game" OR abs:"role-playing games" OR abs:"game developers" OR abs:gamers OR abs:"AI teammate" OR abs:"AI companion" OR abs:Roblox OR abs:Godot OR abs:"Unreal Engine") AND L`
 
-**Blogs and reports.** `python3 -I scripts/blogs.py <date> game_agent`. Often useful: Sony AI, Inworld, Togelius, Hao AI Lab, Google DeepMind. These show no dates, so the script cannot read them; open them in a browser once a week: Ubisoft La Forge (https://www.ubisoft.com/en-us/studio/laforge/news), modl.ai (https://modl.ai/blog), Roblox (https://about.roblox.com/newsroom).
+Run all four. Tried on 17 November to 14 December 2026: the first three returned 72 papers, 33 of them in scope; the fourth added 12 more, including the one on an AI teammate in a live game, the most relevant paper of the month. Expect about 12 in-scope papers a week. Common false matches: video world models, 3D modelling, robot simulation, hardware and security. Papers about NPCs are rare, only 3 in four weeks, so look out for them. All four together missed 3 (GameSWE, on mods for real games, for one); X and Xiaohongshu catch those.
+
+**Blogs and reports.** `python3 -I scripts/blogs.py <date> game_agent`. Often useful: Sony AI, Inworld, Togelius, Hao AI Lab, Google DeepMind. These show no dates, so the script cannot read them; open them in a browser once a week: Ubisoft La Forge (https://www.ubisoft.com/en-us/studio/laforge/news), modl.ai (https://modl.ai/insights), Roblox (https://about.roblox.com/newsroom).
 
 **X.** `(LLM OR agent) NPC game since:<date> min_faves:20`; `"game design" (LLM OR agents) arxiv since:<date>`; `(LLM OR agents) playtesting since:<date>`.
 

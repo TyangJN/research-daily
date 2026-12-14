@@ -16,10 +16,11 @@
 - `(abs:NPC OR abs:NPCs OR abs:"non-player character" OR abs:"non-player characters" OR abs:"game characters" OR abs:"interactive fiction" OR abs:"interactive narrative" OR abs:"interactive storytelling") AND L`
 - `(abs:"game design" OR abs:"game generation" OR abs:"game development" OR abs:"level design" OR abs:"level generation" OR abs:"playable games" OR abs:"game engine" OR abs:playtesting) AND L`
 - `(abs:"video games" OR abs:"video game" OR abs:"game agents" OR abs:"game agent" OR abs:"game-playing" OR abs:Minecraft OR abs:Pokemon OR abs:"text-based games" OR abs:"open-world games") AND L`
+- `(abs:gameplay OR abs:"player experience" OR abs:"role-playing game" OR abs:"role-playing games" OR abs:"game developers" OR abs:gamers OR abs:"AI teammate" OR abs:"AI companion" OR abs:Roblox OR abs:Godot OR abs:"Unreal Engine") AND L`
 
-这三条是 2026年12月14日定的，当天 arXiv 接口一直限流，没有试成。第一次跑的时候看看找得全不全，会误配到什么，再改，然后把这句话换成试出来的数字。当天在 arXiv 网站上搜，11月17日到12月14日大约有 20 篇，一半以上是「设计和制作游戏」，讲 NPC 的很少，所以讲 NPC 的要格外留意，别漏。
+四条都要跑。用 11月17日到12月14日试过：前三条一共 72 篇，收进来 33 篇；第四条再多收 12 篇，包括讲 NPC 的那篇 When Agent Responses Shape What Follows，漏了它就漏掉这个月最对口的一篇。每周大约 12 篇能收。常误配到：视频世界模型、三维建模、机器人仿真、硬件和安全类论文。讲 NPC 的很少，四周只有 3 篇，格外留意。四条合起来漏了 3 篇（例如给真实游戏写模组的 GameSWE），靠小红书和 X 补。
 
-**博客和报告。** `python3 -I scripts/blogs.py <日期> game_agent`。常有的来源：Sony AI、Inworld、Togelius（研究游戏 AI 的学者）、Hao AI Lab、Google DeepMind。下面几家的网页没有日期，脚本看不了，每周一用浏览器看一次：Ubisoft La Forge（https://www.ubisoft.com/en-us/studio/laforge/news）、modl.ai（https://modl.ai/blog）、Roblox（https://about.roblox.com/newsroom）。
+**博客和报告。** `python3 -I scripts/blogs.py <日期> game_agent`。常有的来源：Sony AI、Inworld、Togelius（研究游戏 AI 的学者）、Hao AI Lab、Google DeepMind。下面几家的网页没有日期，脚本看不了，每周一用浏览器看一次：Ubisoft La Forge（https://www.ubisoft.com/en-us/studio/laforge/news）、modl.ai（https://modl.ai/insights）、Roblox（https://about.roblox.com/newsroom）。
 
 **X。** `(LLM OR agent) NPC game since:<日期> min_faves:20`；`"game design" (LLM OR agents) arxiv since:<日期>`；`(LLM OR agents) playtesting since:<日期>`。
 
