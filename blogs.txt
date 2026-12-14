@@ -19,9 +19,12 @@ AI Village | rss | https://aivillageblog.substack.com/feed | social
 Simile | page | https://www.simile.ai/blog | social
 Emergence AI | page | https://www.emergence.ai/blog | social
 FastRUA | page | https://fastrua.ai/blog/ | rua
-Hao AI Lab | page | https://haoailab.com/blogs/ | rua
+Hao AI Lab | page | https://haoailab.com/blogs/ | rua,game_agent
 Skild AI | page | https://www.skild.ai/blogs | rua
 Physical Intelligence | page | https://www.pi.website/blog | rua
 Generalist | page | https://generalistai.com/blog | rua
 Figure | page | https://www.figure.ai/news | rua
 NVIDIA Robotics | rss | https://blogs.nvidia.com/blog/category/robotics/feed/ | rua
+Sony AI | rss | https://ai.sony/archive/rss.xml | game_agent
+Inworld AI | rss | https://inworld.ai/blog/rss.xml | game_agent
+Togelius | rss | https://togelius.blogspot.com/feeds/posts/default | game_agent

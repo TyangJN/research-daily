@@ -13,7 +13,7 @@
 - Forum <ID>, tags <names and IDs>
 - Channel for picks <ID>
 - Forum for a second language <ID>, tags <names and IDs> (delete this line if you only want one)
-- Tool used to post: <for example, Zapier's Discord API request>
+- Bot may touch: <the IDs of the forums and channel above> (`scripts/discord.py` only accepts IDs on this line)
 
 **X / Xiaohongshu**: <which browser, signed in or not, any limits>
 

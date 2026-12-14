@@ -64,15 +64,29 @@ The third line replaces the Chinese files with the English ones.
 3. In Claude Code, say "write today's digest".
 4. To run it every day, ask Claude to create a scheduled task. New arXiv papers appear at 20:00 US Eastern time, Sunday to Thursday, so schedule it after that.
 
-You need Claude Code with web access. Posting to Discord needs a tool that can call the Discord API; I use the Zapier connector. X and Xiaohongshu can only be searched when you are signed in on your own computer. Without them it uses arXiv and blogs.
+You need Claude Code with web access. Posting to Discord uses your own bot, set up in the next section; without Discord it only saves files. X and Xiaohongshu can only be searched when you are signed in on your own computer. Without them it uses arXiv and blogs.
+
+## Set up a Discord bot
+
+It is free. The token stays in the macOS Keychain, never in a file, and Claude does not need to see it.
+
+1. On the [Discord developer page](https://discord.com/developers/applications), click "New Application" and name it.
+2. Under "Bot", turn on "Message Content Intent" and save, so it can read your replies.
+3. Click "Reset Token" and copy the token. In a terminal, run `security add-generic-password -U -a bot -s research-daily-discord -w` and paste the token both times it asks.
+4. List your forum and channel IDs in `config.md` on the "Bot may touch" line.
+5. Run `python3 -I scripts/discord.py invite`, open the link and choose your server. For a private channel, also add the bot in the channel's permissions.
+6. Run `python3 -I scripts/discord.py check`.
+
+It only touches the channels you list and cannot delete anything.
 
 ## Files
 
 | File | What it is |
 | --- | --- |
 | `SKILL.md` (English: `en/SKILL.md`) | The full process: searching, choosing, writing, posting, checking |
-| `topics/` (`en/topics/`) | Scope, main questions and queries per direction. Included: language models controlling robots (RUA), multi-agent game theory, multi-agent social simulation |
+| `topics/` (`en/topics/`) | Scope, main questions and queries per direction. Included: language models controlling robots (RUA), multi-agent game theory, multi-agent social simulation, game agents |
 | `blogs.txt`, `scripts/blogs.py` | The blog sources, and the script that lists what is new |
+| `scripts/discord.py` | Reads and posts in Discord with your own bot |
 | `scripts/compare_numbers.py` | Checks that the numbers agree between two language versions |
 | `examples/` (`en/examples/`) | Samples |
 | `config.example.md` (`en/config.example.md`) | Settings template |

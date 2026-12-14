@@ -61,15 +61,29 @@ cp config.example.md config.md
 3. 在 Claude Code 里说「写今天的调研」。
 4. 想每天自动跑，就让 Claude 建一个定时任务。arXiv 在北京时间周一到周五早上 9 点左右放新论文（美国夏令时是 8 点），定在这之后。
 
-需要：能联网的 Claude Code。发 Discord 需要一个能调用 Discord API 的工具，我用的是 Zapier 连接器。X 和小红书要在自己的电脑上登录后才能搜，没有登录就只用 arXiv 和博客。
+需要：能联网的 Claude Code。发 Discord 用你自己的机器人，见下一节；不用 Discord 就只存文件。X 和小红书要在自己的电脑上登录后才能搜，没有登录就只用 arXiv 和博客。
+
+## 建一个 Discord 机器人
+
+免费。密钥存在 macOS 钥匙串里，不写进文件，也不用给 Claude 看。
+
+1. 在 [Discord 开发者页面](https://discord.com/developers/applications) 点「New Application」，起个名字。
+2. 左边点「Bot」，打开「Message Content Intent」并保存，这样它才读得到你写的评论。
+3. 点「Reset Token」，复制密钥。在终端里运行 `security add-generic-password -U -a bot -s research-daily-discord -w`，它会问两次，都粘贴密钥。
+4. 把论坛和频道的 ID 写进 `config.md` 的「机器人能动的地方」。
+5. 运行 `python3 -I scripts/discord.py invite`，点开它给的链接，选你的服务器。私密频道要另外在频道权限里加上机器人。
+6. 运行 `python3 -I scripts/discord.py check`，看它能不能用。
+
+它只碰你写明的那几个频道，没有删除功能。
 
 ## 文件
 
 | 文件 | 内容 |
 | --- | --- |
 | `SKILL.md` | 完整流程：怎么查、怎么挑、怎么写、怎么发、怎么自查 |
-| `topics/` | 每个方向的范围、大方向、搜索词。现有 RUA（让通用大模型控制机器人）、多智能体博弈、多智能体社会模拟 |
+| `topics/` | 每个方向的范围、大方向、搜索词。现有 RUA（让通用大模型控制机器人）、多智能体博弈、多智能体社会模拟、游戏智能体 |
 | `blogs.txt`、`scripts/blogs.py` | 每天要看的博客来源，以及列出新内容的小程序 |
+| `scripts/discord.py` | 用你自己的机器人读写 Discord |
 | `scripts/compare_numbers.py` | 核对中英文两份稿子的数字 |
 | `examples/` | 样例 |
 | `config.example.md` | 配置模板 |
