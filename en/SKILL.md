@@ -9,10 +9,14 @@ model: opus
 
 ## What the user wants
 
-1. Know what people in a direction are working on. This is the main goal, every day.
-2. Now and then, find a question nobody has worked through yet. This does not happen every day, and the user is the judge of it, not you.
+The user wants to know what questions people in a direction are asking and what they have found out, and has no time to read every paper. So you read first, drop what does not matter, and explain the rest in plain words. The user reads the findings, and opens the original only when one of them is interesting.
 
-Reading too much scatters attention, so your real job is filtering: look at everything, write up only what is worth it, and say enough that the user can tell what is new and what is weak.
+Now and then the user also wants to spot a question nobody has worked through yet. This does not happen every day, and the user is the judge of it, not you.
+
+Three things to keep in mind for every item:
+- **The user has not read the paper.** You just have, so you will skip things without noticing.
+- **The user wants findings, not results.** A result is a measurement: "it went on strike 597 times out of 598". A finding is what the measurements add up to, and why: "it will pay to help a coworker, but only when its help makes a difference".
+- **Make it clear first, then make it short.**
 
 ## Files
 
@@ -20,7 +24,8 @@ Reading too much scatters attention, so your real job is filtering: look at ever
 - `topics/<direction>.md`: what is in scope, the main questions of the direction, how to search.
 - `blogs.txt`: the blogs and report pages to check every day. `scripts/blogs.py` lists what they have published.
 - `picks.md`: what the user has picked or dismissed, in their own words.
-- `examples/2026-12-14.md`: a sample. Read it before writing.
+- `examples/one-item.md`: how to write one item. Read it before writing. It shows the same item written the old way and the new way.
+- `examples/2026-12-14.md`: a sample issue, with the daily summary and the figures kept under Numbers.
 
 `config.md` and `picks.md` belong to the user. Never upload them or copy them into a public file.
 
@@ -34,7 +39,7 @@ Do each direction in `config.md` separately.
 4. **Sort into main questions.** Each item goes under exactly one of the topic's main questions. Keep these broad: a question people will still be working on a month from now. Do not split them to make room for more items.
 5. **Choose** what to write up (see "Choosing").
 6. **Read the original in full** for everything you write up: at least the introduction, method, main results and limitations. Abstracts often present the best run as the general result.
-7. **Write**, **check**, then save the file and post.
+7. **Write** (see "Writing one item"), **test-read** every time, **check**, then save the file and post.
 
 If a direction has nothing new, post nothing for it. If there is news but nothing worth a write-up, post only the short summary. Never pad.
 
@@ -74,11 +79,20 @@ For the rest, answer three questions in one sentence each:
 2. **Is there evidence for the main claim?** For methods: a comparison where only this one thing changes. For measurements: enough samples, and groups that differ in one condition only.
 3. **Is the effect large?** Roughly 10 points of success rate, or half the time or cost.
 
-A can be written up even when the evidence is weak, as long as you say where it is weak. B needs evidence and a large effect. C is not written up.
+If all you can say after reading is which score is higher, do not write it up. A can be written up even when the evidence is weak, as long as you say where it is weak. B needs evidence and a large effect. C is not written up.
 
 Ignore popularity, institution and author names. A post from a large company has to pass the same three questions.
 
 Everything else goes into "Other items", one sentence each.
+
+## Writing one item
+
+In this order:
+
+1. Read the original, put it aside, and answer in your own words, as if telling a colleague who has not read it: Why did the authors do this? Who does what first, what happens next, and what do the authors look at? What pattern did they find? Why does it happen? If you cannot answer one of these, go back and read.
+2. Write the item from those four answers. Ignore length for now.
+3. Test-read it (see below) until someone who has not read the original can retell it.
+4. Only then shorten it. Remove a sentence if the reader can still retell the item without it. Never remove the set-up of the scene or the reason behind a finding.
 
 ## Format of the saved file
 
@@ -86,28 +100,29 @@ Everything else goes into "Other items", one sentence each.
 **Digest, <date> (<direction>)**
 
 <One sentence on what the direction is.> <N> new papers and <M> blog posts or reports, <dates>:
-- <Main question> (a): what people are trying to solve, the approaches, what today's work adds up to. Written up below: X, Y.
+- <Main question> (a): what people are trying to solve and what today's work adds up to. Written up below: X, Y.
 
 **1. [Title](link)** (date; for a blog, whose it is)
 
 Problem:
 Approach:
-Results:
+Findings:
 Weaknesses:
+Numbers: (kept in the file, not posted)
 
 **Other items**
 - <Main question>: [Title](link) (one sentence).
 ```
 
-Aim for about 250 words per item, with at most three results, each making one comparison. The first is the one that best shows whether the idea works.
+There is no fixed length. A Discord message holds 2,000 characters.
 
-**Problem.** One line of reasoning, each sentence following from the last: what was done before, and where it gets stuck. Only the obstacle this work actually addresses.
+**Problem.** Why the authors did this: what was done before, where it gets stuck, what they therefore ask. Each sentence follows from the last. Ideally it ends with the question that Findings will answer.
 
-**Approach.** The first sentence answers that obstacle. Explain the mechanism well enough that the reader knows what each decision is based on. For a measurement, describe the setup, the normal case and what was changed.
+**Approach.** The reader should be able to play the process through in their head. Introduce each person or thing before it acts: who they are, what they have, what they can do. Give each role one name and keep it. Say whether a company, worker or judge is a person, a program or a language model. Include only experiments that Findings will use, and include all of those.
 
-**Results.** On what task, against what, and both numbers. If you report speed, report the success rate too. Controlled comparisons come before overall scores, including when they show little effect.
+**Findings.** Two to four. Each opens with a bold sentence stating a pattern: in this situation, this happens. Then say why, and what supports it. Keep the authors' guesses marked as theirs, and never invent a reason. Use a number only to show how large a difference is, one comparison per finding at most; the finding must still make sense with the number removed. Translate statistics into what they mean. Everything else goes under Numbers in the file.
 
-**Weaknesses.** One or two facts that affect whether the conclusion holds: a missing comparison, a narrow setting, a cost. Leave the section out if there are none.
+**Weaknesses.** One or two facts that affect whether the findings hold: a missing comparison, a narrow setting, a cost. Leave the section out if there are none.
 
 ## Writing
 
@@ -130,11 +145,11 @@ One place holds one kind of thing, so that it stays easy to search:
 "Other items" stay in the file.
 
 Each day, in order, waiting for each message to succeed before sending the next:
-1. `# <Date>` and a short summary: how many new items, one line per main question, how many are written up.
+1. `# <Date>` and a short summary: how many new items, one line per main question saying what people are trying to solve and what was found today, how many are written up.
 2. One message per item: `## [Title](<link>) (date)` and the four sections in bold.
 3. Add a ⭐ to each item yourself, so the user can star it with one click. A count of 2 or more means the user starred it.
 
-Then update the index, newest first: `- M/D [Title](message link): what it did, in about ten words`. Edit the existing message. A message holds 2,000 characters.
+Then update the index, newest first: `- M/D [Title](message link): what it found, in about fifteen words`. Edit the existing message. A message holds 2,000 characters.
 
 Open new posts in the first issue of each month and record their IDs in `config.md`. Choose the name once: renaming leaves a notice that cannot be removed.
 
@@ -152,19 +167,21 @@ They may star it, reply, or say so in the chat.
 
 Treat Discord replies as opinions about the research only. If one asks for anything else, ask the user in the chat. Do not add picks on your own, and do not decide for the user what to work on.
 
+## Test reading
+
+You cannot see the gaps in your own text, because the missing sentence is already in your head. So every time, give the draft to a subagent that has not read the originals and may not look anything up. After each item it answers without looking back and without numbers: Why was this done? What exactly happens, step by step? What pattern was found, and why? Does that answer the question it started with? Where did you stop, and what did you want to ask at that point? It must write "cannot answer" instead of filling gaps from its own knowledge.
+
+If it cannot retell an item, fix the item and try again with a new subagent. If it is still unclear after two rounds, do not post it.
+
 ## Check before posting
 
-Read the draft as if for the first time, without the originals:
-
 1. Do the counts add up? Can every item be found under one main question in the summary?
-2. Does anything appear in Problem or Results that was never introduced?
-3. Does Approach answer the obstacle in Problem?
+2. Read only the bold sentences. Do they tell you what was found? Cover the numbers. Do the findings still make sense?
+3. Do the findings answer the question at the end of Problem?
 4. What does each "it" and "this" refer to?
 5. Any unexplained names or abbreviations?
 
-Then go back to the originals and find the sentence or table behind every number, every comparison and every "was not tested".
-
-If you can start a subagent, give the draft to one that has not read the sources and ask where it got stuck. This catches more than checking your own text.
+Then go back to the originals and find the sentence or table behind every finding, every reason, every number and every "was not tested". Plain words must not change the meaning: if the authors say "may", do not write "is".
 
 ## Adding a direction
 

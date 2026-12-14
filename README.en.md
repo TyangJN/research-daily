@@ -10,13 +10,13 @@ It has two goals: to know what people are working on, and now and then to find a
 
 The issue of 14 December on Discord. At the top is the summary of the day, then one message per item:
 
-<img src="images/daily-post.en.png" width="640" alt="The 14 December digest: a summary of the day, then Lento 1.0 with its problem, approach, results and weaknesses">
+<img src="images/daily-post.en.png" width="640" alt="The 14 December digest: a summary of the day, then Lento 1.0 with its problem, approach, findings and weaknesses">
 
-The index holds only titles and one line each. A title jumps to the full item, and ⭐ marks what the reader picked:
+The index holds only titles, each with its finding in one line. A title jumps to the full item, and ⭐ marks what the reader picked:
 
 <img src="images/index-post.en.png" width="600" alt="The index: papers and blog posts listed by direction">
 
-A longer sample in English: [one paper and two blog posts](en/examples/2026-12-14.md).
+More samples in English: [how to write one item, old and new](en/examples/one-item.md), [one paper and two blog posts](en/examples/2026-12-14.md).
 
 ## What it does each day
 
@@ -24,8 +24,9 @@ A longer sample in English: [one paper and two blog posts](en/examples/2026-12-1
 2. Checks arXiv, blogs and reports, X and Xiaohongshu (a Chinese social platform), and decides what is in scope for each direction.
 3. Sorts everything under a few broad questions, with one line on what people are trying to solve.
 4. Chooses what to write up. The first test is "which of my beliefs about this direction would this change?" If there is no answer, it is not written up. The number is not fixed.
-5. Reads the original in full and writes four sections: problem, approach, results, weaknesses. Every number has to be found in the original.
-6. Saves a file, posts to Discord, updates the index.
+5. Reads the original in full and writes four sections: problem, approach, findings, weaknesses. Findings say what pattern was found and why, not a list of numbers. Clear first, short second.
+6. Has an agent that has not read the original retell each item in its own words. If it cannot, the item is rewritten.
+7. Saves a file, posts to Discord, updates the index.
 
 ## Blogs and reports
 
