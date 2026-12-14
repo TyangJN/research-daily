@@ -19,7 +19,9 @@
 
 2026年12月7日到11日，三条合起来 13 篇，范围内 7 篇。
 
-**X。** `LLM agents "game theory" since:<日期>`；`(LLM OR agents) (negotiation OR collusion OR "Nash") arxiv since:<日期>`。
+**博客和报告。** `python3 -I scripts/blogs.py <日期> game`。常有的来源：Anthropic 研究和对齐博客、Free Systems（研究 AI 和政治经济的 Stanford 学者）、METR、Sakana AI、Andon Labs、Cooperative AI Foundation。
+
+**X。** `LLM agents "game theory" since:<日期>`；`"multi-agent" (blog OR report) since:<日期> min_faves:80`；`(LLM OR agents) (negotiation OR collusion OR "Nash") arxiv since:<日期>`。
 
 **小红书。** 「大模型 博弈论 智能体」。
 

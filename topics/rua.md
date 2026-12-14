@@ -19,6 +19,8 @@
 - 主查询：`abs:"robot-use" OR ti:"robot-use" OR abs:"robot use agent"`。会误配到「the robot uses……」，逐条看摘要。
 - 补充，用来找没写 robot-use 的：`(abs:"coding agent" OR abs:"coding agents") AND cat:cs.RO`、`abs:"recursive self-improvement" AND cat:cs.RO`、`abs:harness AND cat:cs.RO`、`abs:"code-as-policies" AND cat:cs.RO`、`(abs:agentic OR abs:agent) AND (abs:LLM OR abs:VLM) AND cat:cs.RO`。这几条不能省：2026年12月7日到10日，主查询只找到 13 篇，加上补充又找到十几篇范围内的。
 
+**博客和报告。** `python3 -I scripts/blogs.py <日期> rua`。常有的来源：Anthropic 对齐博客、FastRUA、Skild、Physical Intelligence。具身公司的博客多半讲 VLA，按上面的「判断办法」分。
+
 **X。** `"robot-use" since:<日期> min_faves:5`（热门）和 `"robot-use" agent since:<日期>`（最新）。帖子里常有作者刚发布、但 arXiv 编号更早的论文，例如 RoboVerify，用户没看过就收。
 
 **小红书。** 「Robot-Use Agent」「RUA 机器人」。多数是旧论文的解读，有新论文再记。

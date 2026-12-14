@@ -17,6 +17,8 @@
 
 会误配到数字孪生、personas 向量、安全测试，逐条看摘要。2026年12月7日到11日，两条合起来 26 篇，范围内 7 篇。
 
+**博客和报告。** `python3 -I scripts/blogs.py <日期> social`。常有的来源：AI Village、Free Systems、Simile、Anthropic 研究。
+
 **X。** `LLM "social simulation" since:<日期>`；`("generative agents" OR Moltbook OR "silicon samples") arxiv since:<日期>`。
 
 **小红书。** 「大模型 社会模拟 论文」。

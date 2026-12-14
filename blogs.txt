@@ -1,0 +1,27 @@
+# 每天要看的博客和报告。一行一个：名字 | rss 或 page | 网址 | 方向
+# 方向写 topics/ 里的文件名，所有方向都可能有的写 all。加一个来源就加一行。
+# Blogs to check every day. One per line: name | rss or page | URL | direction (a file name in topics/, or all)
+Anthropic Research | page | https://www.anthropic.com/research | all
+Anthropic Alignment | page | https://alignment.anthropic.com/ | all
+OpenAI | rss | https://openai.com/news/rss.xml | all
+Google DeepMind | rss | https://deepmind.google/blog/rss.xml | all
+Google Research | rss | https://research.google/blog/rss/ | all
+Microsoft Research | rss | https://www.microsoft.com/en-us/research/feed/ | all
+Hugging Face | rss | https://huggingface.co/blog/feed.xml | all
+BAIR | rss | https://bair.berkeley.edu/blog/feed.xml | all
+Sakana AI | page | https://pub.sakana.ai/ | all
+METR | rss | https://metr.org/feed.xml | all
+Import AI (weekly) | rss | https://importai.substack.com/feed | all
+Free Systems | rss | https://freesystems.substack.com/feed | game,social
+Cooperative AI Foundation | page | https://www.cooperativeai.com/blog | game
+Andon Labs | page | https://andonlabs.com/blog | game,social
+AI Village | rss | https://aivillageblog.substack.com/feed | social
+Simile | page | https://www.simile.ai/blog | social
+Emergence AI | page | https://www.emergence.ai/blog | social
+FastRUA | page | https://fastrua.ai/blog/ | rua
+Hao AI Lab | page | https://haoailab.com/blogs/ | rua
+Skild AI | page | https://www.skild.ai/blogs | rua
+Physical Intelligence | page | https://www.pi.website/blog | rua
+Generalist | page | https://generalistai.com/blog | rua
+Figure | page | https://www.figure.ai/news | rua
+NVIDIA Robotics | rss | https://blogs.nvidia.com/blog/category/robotics/feed/ | rua
