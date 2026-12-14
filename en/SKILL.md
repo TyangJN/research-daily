@@ -138,6 +138,8 @@ Then update the index, newest first: `- M/D [Title](message link): what it did, 
 
 Open new posts in the first issue of each month and record their IDs in `config.md`. Choose the name once: renaming leaves a notice that cannot be removed.
 
+**A second language.** If `config.md` lists a second forum, post the first version, then translate it item by item into the same layout there. Do not choose again or add anything. Run `python3 -I scripts/compare_numbers.py <first file> <second file>` and look into every number that differs, apart from dates. Point the second index at the second forum's own messages.
+
 Send with `"flags":4` (no link previews) and `"allowed_mentions":{"parse":[]}` (no pings). Read everything back afterwards. If you were interrupted, check what is already there and continue from it. Never delete other people's messages, and ask before deleting your own.
 
 ## When the user likes something

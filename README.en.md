@@ -58,6 +58,8 @@ This prints the titles, dates and links each source has published since that day
 - **Index post**: one per month, with only titles and links.
 - **Picks**: a separate channel with only what you starred.
 
+You can also keep a second forum in another language, with the same layout and one matching message per item. `scripts/compare_numbers.py` checks that the numbers in the two versions agree.
+
 Discord is optional. You can keep just the files.
 
 ## Setup
@@ -85,6 +87,7 @@ You need Claude Code with web access. Posting to Discord needs a tool that can c
 | `SKILL.md` (English: `en/SKILL.md`) | The full process: searching, choosing, writing, posting, checking |
 | `topics/` (`en/topics/`) | Scope, main questions and queries per direction. Included: language models controlling robots (RUA), multi-agent game theory, multi-agent social simulation |
 | `blogs.txt`, `scripts/blogs.py` | The blog sources, and the script that lists what is new |
+| `scripts/compare_numbers.py` | Checks that the numbers agree between two language versions |
 | `examples/` (`en/examples/`) | Samples |
 | `config.example.md` (`en/config.example.md`) | Settings template |
 

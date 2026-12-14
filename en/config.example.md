@@ -12,6 +12,7 @@
 - Server <ID>
 - Forum <ID>, tags <names and IDs>
 - Channel for picks <ID>
+- Forum for a second language <ID>, tags <names and IDs> (delete this line if you only want one)
 - Tool used to post: <for example, Zapier's Discord API request>
 
 **X / Xiaohongshu**: <which browser, signed in or not, any limits>

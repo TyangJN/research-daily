@@ -43,6 +43,8 @@ python3 scripts/blogs.py 2026-12-07 game
 - **目录帖**：一个月一个，只有标题和跳转链接。
 - **挑中的点**：单独一个频道，只放你点过 ⭐ 的。
 
+也可以再开一个英文论坛，摆法相同，每条和中文一一对应。译完用 `scripts/compare_numbers.py` 核对两边的数字。
+
 不用 Discord 也可以，只存文件。
 
 ## 怎么用
@@ -67,6 +69,7 @@ cp config.example.md config.md
 | `SKILL.md` | 完整流程：怎么查、怎么挑、怎么写、怎么发、怎么自查 |
 | `topics/` | 每个方向的范围、大方向、搜索词。现有 RUA（让通用大模型控制机器人）、多智能体博弈、多智能体社会模拟 |
 | `blogs.txt`、`scripts/blogs.py` | 每天要看的博客来源，以及列出新内容的小程序 |
+| `scripts/compare_numbers.py` | 核对中英文两份稿子的数字 |
 | `examples/` | 样例 |
 | `config.example.md` | 配置模板 |
 | `en/` | 英文版的流程、方向页、配置模板和样例 |
