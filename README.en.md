@@ -8,30 +8,15 @@ It has two goals: to know what people are working on, and now and then to find a
 
 ## Example
 
-The issue of 14 December on Discord. The screenshots are from the Chinese version; the English version uses the same layout. At the top is the summary of the day, then one message per item:
+The issue of 14 December on Discord. At the top is the summary of the day, then one message per item:
 
-<img src="images/daily-post.png" width="640" alt="The 14 December digest in Chinese: a summary of the day, then Lento 1.0 with its problem, approach, results and weaknesses">
-
-The same item in English:
-
-> **[Lento 1.0](https://arxiv.org/abs/2612.18627)** (11 December)
->
-> **Problem**: Small open models run fast but succeed far less often than GPT-6 Astra at controlling robots. They are usually trained to write free-form code with a large set of tools. The same action can then be written in many ways, and with limited training data a small model does not learn it.
->
-> **Approach**: Give the model only five operations: find an object, move to a place, move by a distance, open or close the gripper, finish. It writes a short piece of code in a fixed format, sees the result, and writes the next. The authors trained an open model on 6,584 simulated runs, keeping the parts where a failure was corrected.
->
-> **Results**:
-> - Same training runs, only the interface changed: 24.5% average success on four simulated benchmarks with free-form code, 51.0% with the five operations.
-> - GPT-6 Astra, not trained on these runs, hardly changes: 76.9% with free-form code, 74.8% with the five operations.
-> - On a real robot, 40 runs: Lento succeeds in 82.5% with 0.89 seconds of delay per step; GPT-6 Astra in 97.5% with 11.1 seconds. Neither delay includes network upload.
->
-> **Weaknesses**: One of the four benchmarks goes the other way, 22.5% with free-form code and 16.0% with the five operations. The authors say the operations suit only two-finger grippers, not dexterous hands, cloth folding or assembly that needs force control.
+<img src="images/daily-post.en.png" width="640" alt="The 14 December digest: a summary of the day, then Lento 1.0 with its problem, approach, results and weaknesses">
 
 The index holds only titles and one line each. A title jumps to the full item, and ⭐ marks what the reader picked:
 
-<img src="images/index-post.png" width="560" alt="The index in Chinese: papers and blog posts listed by direction">
+<img src="images/index-post.en.png" width="600" alt="The index: papers and blog posts listed by direction">
 
-More samples in English: [one paper and two blog posts](en/examples/2026-12-14.md).
+A longer sample in English: [one paper and two blog posts](en/examples/2026-12-14.md).
 
 ## What it does each day
 
