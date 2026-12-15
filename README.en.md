@@ -20,13 +20,23 @@ More samples in English: [how to write one item, old and new](en/examples/one-it
 
 ## What it does each day
 
-1. Looks at what you starred yesterday and puts it in a separate channel.
+1. Reads your stars and comments from yesterday. Starred items go into a separate channel; comments are used to improve the write-ups (see the next section).
 2. Checks arXiv, blogs and reports, X and Xiaohongshu (a Chinese social platform), and decides what is in scope for each direction.
 3. Sorts everything under a few broad questions, with one line on what people are trying to solve.
 4. Chooses what to write up. The first test is "which of my beliefs about this direction would this change?" If there is no answer, it is not written up. The number is not fixed.
 5. Reads the original in full and writes four sections: problem, approach, findings, weaknesses. Findings say what pattern was found and why, not a list of numbers. Clear first, short second.
 6. Has an agent that has not read the original retell each item in its own words. If it cannot, the item is rewritten.
 7. Saves a file, posts to Discord, updates the index.
+
+## How it learns from your comments
+
+Write whatever comes to mind under each item. The next day it handles your comments before writing anything new:
+
+1. It compares each comment with the original. If you understood something the paper does not say, the write-up was misleading. If you asked about something it did not mention, the write-up left it out.
+2. It corrects the old item and replies once: what changed, what the paper says, and one or two facts you may not have noticed.
+3. It records the mistake as a rule. When the same kind of mistake happens twice, the rule goes into `SKILL.md` and applies to everything from then on.
+
+It does not simply follow your taste. Items related to your picks make up at most half of an issue, and each issue looks for something that contradicts your view or comes from an area you have never commented on.
 
 ## Blogs and reports
 
@@ -91,4 +101,4 @@ It only touches the channels you list and cannot delete anything.
 | `examples/` (`en/examples/`) | Samples |
 | `config.example.md` (`en/config.example.md`) | Settings template |
 
-`config.md` and `picks.md` (what you picked) stay on your machine and are listed in `.gitignore`.
+`config.md`, `picks.md` (what you picked) and `lessons.md` (wording that misled you) stay on your machine and are listed in `.gitignore`.

@@ -28,3 +28,4 @@ NVIDIA Robotics | rss | https://blogs.nvidia.com/blog/category/robotics/feed/ | 
 Sony AI | rss | https://ai.sony/archive/rss.xml | game_agent
 Inworld AI | rss | https://inworld.ai/blog/rss.xml | game_agent
 Togelius | rss | https://togelius.blogspot.com/feeds/posts/default | game_agent
+Artificial Analysis | page | https://artificialanalysis.ai/articles | rua
