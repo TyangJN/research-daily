@@ -34,7 +34,7 @@ Write whatever comes to mind under each item. The next day it handles your comme
 
 1. It compares each comment with the original. If you understood something the paper does not say, the write-up was misleading. If you asked about something it did not mention, the write-up left it out.
 2. It corrects the old item and replies once: what changed, what the paper says, and one or two facts you may not have noticed.
-3. It records the mistake as a rule. When the same kind of mistake happens twice, the rule goes into `SKILL.md` and applies to everything from then on.
+3. It records the mistake as a rule. Only when the same kind of mistake happens again does it change `SKILL.md`, at most one rule a day, and each change can be undone on its own.
 
 It does not simply follow your taste. Items related to your picks make up at most half of an issue, and each issue looks for something that contradicts your view or comes from an area you have never commented on.
 
